@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramyaaelectro.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /api/
+
+# Disallow private areas
+Disallow: /login/
